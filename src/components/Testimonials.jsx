@@ -50,7 +50,7 @@ const testimonials = [
 
 const Testimonials = () => {
   return (
-    <section id="testimonials" style={{ padding: '120px 0', backgroundColor: 'var(--bg-black)', overflow: 'hidden', position: 'relative' }}>
+    <section id="testimonials" className="section-testimonials" style={{ padding: '120px 0', backgroundColor: 'var(--bg-black)', overflow: 'hidden', position: 'relative' }}>
       
       {/* Massive Background Text */}
       <div style={{
@@ -102,8 +102,8 @@ const Testimonials = () => {
         <div style={{ width: '100%', position: 'relative', marginTop: '20px' }}>
           
           {/* Gradient Masks for smooth fading edges */}
-          <div style={{ position: 'absolute', top: 0, bottom: 0, left: 0, width: '150px', background: 'linear-gradient(to right, var(--bg-black), transparent)', zIndex: 10, pointerEvents: 'none' }} />
-          <div style={{ position: 'absolute', top: 0, bottom: 0, right: 0, width: '150px', background: 'linear-gradient(to left, var(--bg-black), transparent)', zIndex: 10, pointerEvents: 'none' }} />
+          <div className="testimonial-fade-left" />
+          <div className="testimonial-fade-right" />
 
           <InfiniteSlider gap={16} duration={60} durationOnHover={200}>
             {testimonials.map((testimonial) => (
@@ -111,8 +111,6 @@ const Testimonials = () => {
                 key={testimonial.id} 
                 className="testimonial-card"
                 style={{
-                  width: '300px',
-                  padding: '24px',
                   backgroundColor: 'rgba(255, 255, 255, 0.03)',
                   border: '1px solid rgba(255, 255, 255, 0.08)',
                   borderRadius: '20px',
@@ -143,6 +141,8 @@ const Testimonials = () => {
                   <img 
                     src={testimonial.avatar} 
                     alt={testimonial.name}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: '40px', height: '40px', borderRadius: '50%', objectFit: 'cover' }}
                   />
                   <div>

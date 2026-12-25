@@ -21,7 +21,7 @@ const InfiniteGallery = () => {
 
   return (
     <>
-      <section id="infinite-gallery" style={{ paddingBottom: '60px', paddingTop: '120px', overflow: 'hidden', position: 'relative' }}>
+      <section id="infinite-gallery" className="section-infinite-gallery" style={{ paddingBottom: '60px', paddingTop: '120px', overflow: 'hidden', position: 'relative' }}>
         
         {/* Massive Background Text */}
         <div style={{
@@ -72,6 +72,8 @@ const InfiniteGallery = () => {
               <img
                 src={src}
                 alt={`Gallery preview ${idx}`}
+                loading="lazy"
+                decoding="async"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', cursor: 'pointer', transition: 'transform 0.3s' }}
                 onClick={() => setEnlargedImage(src)}
                 onMouseEnter={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
@@ -90,6 +92,8 @@ const InfiniteGallery = () => {
               <img
                 src={src}
                 alt={`Gallery preview reverse ${idx}`}
+                loading="lazy"
+                decoding="async"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', cursor: 'pointer', transition: 'transform 0.3s' }}
                 onClick={() => setEnlargedImage(src)}
                 onMouseEnter={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
@@ -135,7 +139,7 @@ const InfiniteGallery = () => {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              padding: '40px'
+              padding: '20px'
             }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -146,8 +150,8 @@ const InfiniteGallery = () => {
               onClick={() => setEnlargedImage(null)}
               style={{
                 position: 'absolute',
-                top: '40px',
-                right: '40px',
+                top: '20px',
+                right: '20px',
                 background: 'rgba(255,255,255,0.1)',
                 border: 'none',
                 color: 'white',

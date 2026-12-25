@@ -77,7 +77,7 @@ const teamData = [
 
 const Team = () => {
   return (
-    <section id="team" style={{ padding: '120px 20px', backgroundColor: 'var(--bg-black)', overflow: 'hidden', position: 'relative' }}>
+    <section id="team" className="section-team" style={{ padding: '120px 20px', backgroundColor: 'var(--bg-black)', overflow: 'hidden', position: 'relative' }}>
       
       {/* Massive Background Text */}
       <div style={{
@@ -126,15 +126,15 @@ const Team = () => {
         </motion.div>
 
         {/* Team Grid */}
-        <div className="team-grid" style={{ width: '100%', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '30px' }}>
+        <div className="team-grid">
           {teamData.map((value, index) => (
             <motion.div
               key={index}
-              initial={{ y: 40, opacity: 0 }}
+              initial={{ y: 30, opacity: 0 }}
               whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.8, delay: index * 0.1, ease: [0.21, 0.47, 0.32, 0.98] }}
-              style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px' }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.6, delay: index * 0.08, ease: [0.21, 0.47, 0.32, 0.98] }}
+              style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px' }}
               className="team-card"
             >
               {/* Image Container */}
@@ -142,16 +142,16 @@ const Team = () => {
                 <img
                   src={value.image}
                   alt={value.name}
-                  style={{ width: '100%', height: 'auto', display: 'block', transition: 'filter 0.5s ease', filter: 'grayscale(100%)' }}
-                  onMouseEnter={(e) => e.currentTarget.style.filter = 'grayscale(0%)'}
-                  onMouseLeave={(e) => e.currentTarget.style.filter = 'grayscale(100%)'}
+                  loading="lazy"
+                  decoding="async"
+                  className="team-card-img"
                 />
               </div>
 
               {/* Info Container */}
-              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px', width: '100%' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px', width: '100%' }}>
                 <div style={{ textAlign: 'center' }}>
-                  <h3 className="display-text" style={{ fontSize: '1.8rem', letterSpacing: '1px', margin: '0 0 5px 0' }}>
+                  <h3 className="display-text team-card-name" style={{ fontSize: '1.8rem', letterSpacing: '1px', margin: '0 0 4px 0' }}>
                     {value.name}
                   </h3>
                   <p style={{ fontSize: '14px', color: 'var(--text-muted)', margin: 0, textTransform: 'uppercase', letterSpacing: '1px' }}>

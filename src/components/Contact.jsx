@@ -24,7 +24,7 @@ const Footer = () => {
     <footer className="footer" id="contact" style={{ display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-black)', padding: 0 }}>
       
       {/* Connect Section (QR Codes) */}
-      <div style={{ 
+      <div className="footer-connect" style={{ 
         width: '100%', 
         maxWidth: '1200px', 
         margin: '0 auto', 
@@ -39,9 +39,9 @@ const Footer = () => {
           <p style={{ color: 'var(--text-secondary)', letterSpacing: '2px', textTransform: 'uppercase', fontSize: '14px', fontWeight: 'bold' }}>Scan to start a conversation</p>
         </div>
 
-        <div style={{ display: 'flex', gap: '40px', flexWrap: 'wrap', justifyContent: 'center' }}>
+        <div className="footer-qr-grid" style={{ display: 'flex', gap: '40px', flexWrap: 'wrap', justifyContent: 'center' }}>
           {/* Instagram QR Card */}
-          <div style={{ 
+          <div className="footer-qr-card" style={{ 
             background: 'rgba(255,255,255,0.02)', 
             border: '1px solid rgba(255,255,255,0.08)', 
             padding: '40px', 
@@ -66,7 +66,7 @@ const Footer = () => {
           </div>
 
           {/* WhatsApp QR Card */}
-          <div style={{ 
+          <div className="footer-qr-card" style={{ 
             background: 'rgba(255,255,255,0.02)', 
             border: '1px solid rgba(255,255,255,0.08)', 
             padding: '40px', 
@@ -100,11 +100,11 @@ const Footer = () => {
         position: 'relative',
         overflow: 'hidden'
       }}>
-        <div style={{
+        <div className="footer-links-grid" style={{
           maxWidth: '1200px',
           margin: '0 auto',
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
           gap: '60px',
           padding: '0 40px',
           position: 'relative',

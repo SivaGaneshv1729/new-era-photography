@@ -5,101 +5,149 @@ import {
   Gift,
   Camera,
   Mountain,
-  ArrowLeft,
+  ChevronLeft,
+  ChevronRight,
   Building,
   Target,
   Leaf,
+  Film,
+  Compass,
+  Music,
   X
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import MasonryGrid from "./MasonryGrid";
+import mediaData from "../data/media.json";
 import '../index.css';
+
+const PAGE_SIZE = 24;
 
 const items = [
   {
     id: 1,
+    mediaKey: "short-films",
     title: "Short Films",
     description: "Cinematic moments capturing your special day.",
-    imgSrc: "/Cover/Short films.png",
+    imgSrc: "/Cover/short-films.webp",
     icon: <Heart size={24} />,
     linkHref: "#",
   },
   {
     id: 2,
-    title: "Product",
-    description: "Stunning visuals and professional product cinematography.",
-    imgSrc: "/Cover/product.jpg.jpeg",
-    icon: <Video size={24} />,
+    mediaKey: "brand-films",
+    title: "Brand Films",
+    description: "High-impact visual storytelling for bold brands.",
+    imgSrc: "/Cover/product.webp",
+    icon: <Film size={24} />,
     linkHref: "#",
   },
   {
     id: 3,
-    title: "Fashion",
-    description: "Vibrant photography elevating your fashion identity.",
-    imgSrc: "/Cover/fashion.jpg.jpeg",
-    icon: <Gift size={24} />,
+    mediaKey: "product",
+    title: "Product",
+    description: "Stunning visuals and professional product cinematography.",
+    imgSrc: "/Cover/product.webp",
+    icon: <Video size={24} />,
     linkHref: "#",
   },
   {
     id: 4,
-    title: "Food",
-    description: "Mouthwatering culinary visuals for your brand.",
-    imgSrc: "/Cover/food.jpg.jpeg",
-    icon: <Camera size={24} />,
+    mediaKey: "fashion",
+    title: "Fashion",
+    description: "Vibrant photography elevating your fashion identity.",
+    imgSrc: "/Cover/fashion.webp",
+    icon: <Gift size={24} />,
     linkHref: "#",
   },
   {
     id: 5,
-    title: "Documentaries",
-    description: "Raw and authentic real-world storytelling.",
-    imgSrc: "/Cover/Documentary.jpg.jpeg",
-    icon: <Mountain size={24} />,
+    mediaKey: "food",
+    title: "Food",
+    description: "Mouthwatering culinary visuals for your brand.",
+    imgSrc: "/Cover/food.webp",
+    icon: <Camera size={24} />,
     linkHref: "#",
   },
   {
     id: 6,
-    title: "Architecture",
-    description: "Striking structural photography highlighting modern design.",
-    imgSrc: "/Cover/interior architecture.jpg.jpeg",
-    icon: <Building size={24} />,
+    mediaKey: "documentaries",
+    title: "Documentaries",
+    description: "Raw and authentic real-world storytelling.",
+    imgSrc: "/Cover/documentary.webp",
+    icon: <Mountain size={24} />,
     linkHref: "#",
   },
   {
     id: 7,
-    title: "Sports",
-    description: "Dynamic action shots freezing perfect moments.",
-    imgSrc: "/Cover/sports.WEBP",
-    icon: <Target size={24} />,
+    mediaKey: "architecture",
+    title: "Architecture",
+    description: "Striking structural photography highlighting modern design.",
+    imgSrc: "/Cover/architecture.webp",
+    icon: <Building size={24} />,
     linkHref: "#",
   },
   {
     id: 8,
+    mediaKey: "sports",
+    title: "Sports",
+    description: "Dynamic action shots freezing perfect moments.",
+    imgSrc: "/Cover/sports.webp",
+    icon: <Target size={24} />,
+    linkHref: "#",
+  },
+  {
+    id: 9,
+    mediaKey: "wildlife",
     title: "Wildlife",
     description: "Breathtaking glimpses capturing untamed natural beauty.",
-    imgSrc: "/Cover/wildlife.jpg.jpeg",
+    imgSrc: "/Cover/wildlife.webp",
     icon: <Leaf size={24} />,
+    linkHref: "#",
+  },
+  {
+    id: 10,
+    mediaKey: "street-photography",
+    title: "Street",
+    description: "Candid urban frames and everyday stories.",
+    imgSrc: "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/01-thumb.webp",
+    icon: <Camera size={24} />,
+    linkHref: "#",
+  },
+  {
+    id: 11,
+    mediaKey: "north",
+    title: "North",
+    description: "Vibrant travel and cultural frames from North India.",
+    imgSrc: "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/01-thumb.webp",
+    icon: <Compass size={24} />,
+    linkHref: "#",
+  },
+  {
+    id: 12,
+    mediaKey: "telangana-folk-songs",
+    title: "Folk Songs",
+    description: "Celebrating Telangana's rich folk music and heritage.",
+    imgSrc: "/Cover/documentary.webp",
+    icon: <Music size={24} />,
     linkHref: "#",
   }
 ];
 
-// Dummy images with explicitly different aspect ratios (tall, wide, square) to create a dynamic grid
-const dummyImages = [
-  "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&h=800&fit=crop", // Tall
-  "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=900&h=500&fit=crop", // Ultra Wide
-  "https://images.unsplash.com/photo-1530103862676-de3c9de59f9e?q=80&w=600&h=600&fit=crop", // Square
-  "https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=700&h=1000&fit=crop", // Very Tall
-  "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?q=80&w=800&h=600&fit=crop", // Wide
-  "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=500&h=750&fit=crop", // Tall
-  "https://images.unsplash.com/photo-1502982720700-baf97d422079?q=80&w=800&h=800&fit=crop", // Square
-  "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1000&h=500&fit=crop", // Ultra Wide
-  "https://images.unsplash.com/photo-1478146896981-b80fe463b330?q=80&w=600&h=900&fit=crop"  // Tall
-];
+const VISIBLE_CARDS = 7;
 
 const ExpandingCards = () => {
   const [activeIndex, setActiveIndex] = React.useState(0);
+  const [startIndex, setStartIndex] = React.useState(0);
   const [isDesktop, setIsDesktop] = React.useState(false);
   const [selectedGallery, setSelectedGallery] = React.useState(null);
   const [enlargedImage, setEnlargedImage] = React.useState(null);
+  const [visibleCount, setVisibleCount] = React.useState(PAGE_SIZE);
+
+  const maxStart = Math.max(0, items.length - VISIBLE_CARDS);
+  const visibleItems = React.useMemo(
+    () => items.slice(startIndex, startIndex + VISIBLE_CARDS),
+    [startIndex]
+  );
 
   React.useEffect(() => {
     const handleResize = () => {
@@ -114,22 +162,34 @@ const ExpandingCards = () => {
     if (activeIndex === null) return {};
 
     if (isDesktop) {
-      const columns = items
+      const columns = visibleItems
         .map((_, index) => (index === activeIndex ? "5fr" : "1fr"))
         .join(" ");
       return { gridTemplateColumns: columns };
-    } else {
-      const rows = items
-        .map((_, index) => (index === activeIndex ? "5fr" : "1fr"))
-        .join(" ");
-      return { gridTemplateRows: rows };
     }
-  }, [activeIndex, items.length, isDesktop]);
+    return {};
+  }, [activeIndex, visibleItems, isDesktop]);
 
-  const openGallery = (index) => {
-    setSelectedGallery(items[index]);
+  const handleNext = () => {
+    setStartIndex((i) => Math.min(i + 1, maxStart));
+    setActiveIndex(VISIBLE_CARDS - 1);
+  };
+
+  const handlePrev = () => {
+    setStartIndex((i) => Math.max(i - 1, 0));
+    setActiveIndex(0);
+  };
+
+  const openGallery = (item) => {
+    setSelectedGallery(item);
+    setVisibleCount(PAGE_SIZE);
     document.body.style.overflow = 'hidden';
   };
+
+  const activeMedia = React.useMemo(() => {
+    if (!selectedGallery) return [];
+    return mediaData[selectedGallery.mediaKey] || [];
+  }, [selectedGallery]);
 
   const closeGallery = () => {
     setSelectedGallery(null);
@@ -161,88 +221,182 @@ const ExpandingCards = () => {
           </motion.p>
         </div>
         {isDesktop ? (
-          <ul
-            className="expanding-cards-container"
-            style={{
-              ...gridStyle,
-              gridTemplateRows: '1fr'
-            }}
-          >
-            {items.map((item, index) => (
-              <li
-                key={item.id}
-                className="expanding-card"
-                onMouseEnter={() => setActiveIndex(index)}
-                onFocus={() => setActiveIndex(index)}
-                onClick={() => openGallery(index)}
-                tabIndex={0}
-                data-active={activeIndex === index}
-              >
-                <img
-                  src={item.imgSrc}
-                  alt={item.title}
-                  loading="lazy"
-                  decoding="async"
-                  className="expanding-card-img"
-                />
-                <div className="expanding-card-gradient" />
+          <div style={{ position: 'relative', maxWidth: '1500px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '20px', padding: '0 24px' }}>
+            <motion.button
+              type="button"
+              onClick={handlePrev}
+              disabled={startIndex === 0}
+              aria-label="Previous category"
+              whileHover={startIndex > 0 ? { scale: 1.1, color: 'var(--primary-red)' } : undefined}
+              animate={startIndex > 0 ? { x: [0, -5, 0] } : { x: 0 }}
+              transition={{ duration: 2, repeat: startIndex > 0 ? Infinity : 0, ease: 'easeInOut' }}
+              style={{
+                flexShrink: 0,
+                background: 'none',
+                border: 'none',
+                color: startIndex === 0 ? 'rgba(255,255,255,0.2)' : '#fff',
+                cursor: startIndex === 0 ? 'default' : 'pointer',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: '6px',
+                padding: '8px',
+              }}
+            >
+              <ChevronLeft size={36} strokeWidth={2} />
+            </motion.button>
 
-                <article className="expanding-card-content">
-                  <h3 className="expanding-card-title-vertical display-text">
-                    {item.title}
-                  </h3>
+            <ul
+              className="expanding-cards-container"
+              style={{
+                ...gridStyle,
+                gridTemplateRows: '1fr',
+                flex: 1,
+                margin: '10px auto 40px',
+                padding: 0,
+              }}
+            >
+              {visibleItems.map((item, index) => (
+                <li
+                  key={item.id}
+                  className="expanding-card"
+                  onMouseEnter={() => setActiveIndex(index)}
+                  onFocus={() => setActiveIndex(index)}
+                  onClick={() => openGallery(item)}
+                  tabIndex={0}
+                  data-active={activeIndex === index}
+                >
+                  <img
+                    src={item.imgSrc}
+                    alt={item.title}
+                    loading="lazy"
+                    decoding="async"
+                    className="expanding-card-img"
+                  />
+                  <div className="expanding-card-gradient" />
 
-                  <div className="expanding-card-icon">
-                    {item.icon}
-                  </div>
+                  <article className="expanding-card-content">
+                    <h3 className="expanding-card-title-vertical display-text">
+                      {item.title}
+                    </h3>
 
-                  <h3 className="expanding-card-title display-text">
-                    {item.title}
-                  </h3>
+                    <div className="expanding-card-icon">
+                      {item.icon}
+                    </div>
 
-                  <p className="expanding-card-desc">
-                    {item.description}
-                  </p>
+                    <h3 className="expanding-card-title display-text">
+                      {item.title}
+                    </h3>
 
-                  {/* Visual hint to click to open gallery */}
-                  {activeIndex === index && (
-                    <motion.div
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      transition={{ delay: 0.5 }}
-                      style={{ marginTop: '10px', fontSize: '12px', color: 'var(--primary-red)', textTransform: 'uppercase', letterSpacing: '2px', fontWeight: 'bold' }}
-                    >
-                      Click to open gallery →
-                    </motion.div>
-                  )}
-                </article>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <div className="mobile-works-grid">
-            {items.map((item, index) => (
-              <button
-                key={item.id}
-                type="button"
-                className="mobile-work-card"
-                onClick={() => openGallery(index)}
-                aria-label={`Open ${item.title} gallery`}
-              >
-                <img
-                  src={item.imgSrc}
-                  alt={item.title}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div className="mobile-work-overlay">
-                  <div className="mobile-work-icon">{item.icon}</div>
-                  <h3 className="mobile-work-title display-text">{item.title}</h3>
-                  <span className="mobile-work-cta">Explore →</span>
-                </div>
-              </button>
-            ))}
+                    <p className="expanding-card-desc">
+                      {item.description}
+                    </p>
+
+                    {activeIndex === index && (
+                      <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ delay: 0.3 }}
+                        style={{ marginTop: '10px', fontSize: '12px', color: 'var(--primary-red)', textTransform: 'uppercase', letterSpacing: '2px', fontWeight: 'bold' }}
+                      >
+                        Click to open gallery →
+                      </motion.div>
+                    )}
+                  </article>
+                </li>
+              ))}
+            </ul>
+
+            <motion.button
+              type="button"
+              onClick={handleNext}
+              disabled={startIndex >= maxStart}
+              aria-label="Next category"
+              whileHover={startIndex < maxStart ? { scale: 1.1, color: 'var(--primary-red)' } : undefined}
+              animate={startIndex < maxStart ? { x: [0, 5, 0] } : { x: 0 }}
+              transition={{ duration: 2, repeat: startIndex < maxStart ? Infinity : 0, ease: 'easeInOut' }}
+              style={{
+                flexShrink: 0,
+                background: 'none',
+                border: 'none',
+                color: startIndex >= maxStart ? 'rgba(255,255,255,0.2)' : '#fff',
+                cursor: startIndex >= maxStart ? 'default' : 'pointer',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: '6px',
+                padding: '8px',
+              }}
+            >
+              <ChevronRight size={36} strokeWidth={2} />
+            </motion.button>
           </div>
+        ) : (
+          <>
+            <div className="mobile-works-grid">
+              {visibleItems.slice(0, 6).map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  className="mobile-work-card"
+                  onClick={() => openGallery(item)}
+                  aria-label={`Open ${item.title} gallery`}
+                >
+                  <img
+                    src={item.imgSrc}
+                    alt={item.title}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div className="mobile-work-overlay">
+                    <div className="mobile-work-icon">{item.icon}</div>
+                    <h3 className="mobile-work-title display-text">{item.title}</h3>
+                    <span className="mobile-work-cta">Explore →</span>
+                  </div>
+                </button>
+              ))}
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: '28px', marginTop: '28px' }}>
+              <motion.button
+                type="button"
+                onClick={handlePrev}
+                disabled={startIndex === 0}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  color: startIndex === 0 ? 'rgba(255,255,255,0.25)' : '#fff',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  textTransform: 'uppercase',
+                  letterSpacing: '2px',
+                  fontSize: '12px',
+                  fontWeight: 'bold',
+                  cursor: startIndex === 0 ? 'default' : 'pointer',
+                }}
+              >
+                <ChevronLeft size={28} strokeWidth={2} />
+              </motion.button>
+              <motion.button
+                type="button"
+                onClick={handleNext}
+                disabled={startIndex >= maxStart}
+                aria-label="Next category"
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  color: startIndex >= maxStart ? 'rgba(255,255,255,0.25)' : '#fff',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  padding: '6px',
+                  cursor: startIndex >= maxStart ? 'default' : 'pointer',
+                }}
+              >
+                <ChevronRight size={28} strokeWidth={2} />
+              </motion.button>
+            </div>
+          </>
         )}
       </section>
 
@@ -298,22 +452,61 @@ const ExpandingCards = () => {
               </button>
             </div>
 
-            <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
-              <MasonryGrid
-                items={dummyImages}
-                gap="10px"
-                staggerDelay={0.1}
-                renderItem={(img, i) => (
-                  <img
-                    src={img}
-                    alt={`Gallery image ${i}`}
-                    loading="lazy"
-                    decoding="async"
-                    style={{ width: '100%', display: 'block', borderRadius: '8px', cursor: 'pointer' }}
-                    onClick={() => setEnlargedImage(img)}
+            <div style={{ maxWidth: '1400px', margin: '0 auto', width: '100%' }}>
+              {activeMedia.length > 0 ? (
+                <>
+                  <MasonryGrid
+                    items={activeMedia.slice(0, visibleCount)}
+                    gap="10px"
+                    staggerDelay={0.04}
+                    renderItem={(media, i) => (
+                      <img
+                        src={media.thumb}
+                        alt={media.alt || `${selectedGallery.title} ${i + 1}`}
+                        width={media.w}
+                        height={media.h}
+                        loading="lazy"
+                        decoding="async"
+                        style={{
+                          width: '100%',
+                          height: 'auto',
+                          aspectRatio: media.w && media.h ? `${media.w} / ${media.h}` : undefined,
+                          display: 'block',
+                          borderRadius: '8px',
+                          cursor: 'pointer'
+                        }}
+                        onClick={() => setEnlargedImage(media.full)}
+                      />
+                    )}
                   />
-                )}
-              />
+                  {visibleCount < activeMedia.length && (
+                    <div style={{ display: 'flex', justifyContent: 'center', marginTop: '40px' }}>
+                      <button
+                        type="button"
+                        className="btn btn-white"
+                        onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                      >
+                        Load More ({activeMedia.length - visibleCount} remaining)
+                      </button>
+                    </div>
+                  )}
+                </>
+              ) : (
+                <div style={{
+                  textAlign: 'center',
+                  padding: '80px 20px',
+                  border: '1px dashed rgba(255,255,255,0.2)',
+                  borderRadius: '16px',
+                  color: 'var(--text-secondary)'
+                }}>
+                  <p style={{ fontSize: '1.1rem', marginBottom: '8px', color: '#fff', textTransform: 'uppercase', letterSpacing: '2px' }}>
+                    Coming Soon
+                  </p>
+                  <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', margin: 0 }}>
+                    Media for {selectedGallery.title} is currently being uploaded. Check back shortly!
+                  </p>
+                </div>
+              )}
             </div>
           </motion.div>
         )}
@@ -365,8 +558,10 @@ const ExpandingCards = () => {
               src={enlargedImage}
               alt="Enlarged gallery view"
               style={{
-                maxWidth: '100%',
-                maxHeight: '100%',
+                maxWidth: '92vw',
+                maxHeight: '90vh',
+                width: 'auto',
+                height: 'auto',
                 borderRadius: '8px',
                 boxShadow: '0 20px 50px rgba(0,0,0,0.5)',
                 objectFit: 'contain'

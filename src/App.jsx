@@ -12,18 +12,27 @@ import './index.css';
 
 function App() {
   useEffect(() => {
+    // Use native smooth scrolling on touch/mobile devices for better performance and battery life
+    const isTouchDevice = window.matchMedia('(pointer: coarse)').matches || window.innerWidth < 1024;
+    if (isTouchDevice) return;
+
     const lenis = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smooth: true,
     });
 
+    let rafId;
     function raf(time) {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
-    requestAnimationFrame(raf);
-    return () => lenis.destroy();
+    rafId = requestAnimationFrame(raf);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      lenis.destroy();
+    };
   }, []);
 
   return (

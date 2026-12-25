@@ -7,7 +7,7 @@ const Hero = () => {
   const [isPaused, setIsPaused] = useState(false);
 
   return (
-    <section className="hero" id="home" style={{ position: 'relative', overflow: 'hidden', height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: 'var(--bg-black)' }}>
+    <section className="hero hero-section" id="home">
       
       {/* Brand Name Text (Revealed when video fades) */}
       <motion.div 
@@ -30,13 +30,14 @@ const Hero = () => {
         </motion.h1>
       </motion.div>
 
-      {/* Looping Hero Video */}
+      {/* Looping Hero Video (auto-optimized via Cloudinary for mobile vs desktop) */}
       <motion.video 
         autoPlay 
         loop 
         muted 
         playsInline
-        src="https://res.cloudinary.com/ngnxyvnm/video/upload/v1790794686/hero-video.mp4"
+        preload="metadata"
+        src="https://res.cloudinary.com/ngnxyvnm/video/upload/f_auto,q_auto,w_1280/v1790794686/hero-video.mp4"
         style={{
           position: 'absolute',
           top: 0,
@@ -81,29 +82,14 @@ const Hero = () => {
       }} />
 
       {/* Pause Button */}
-      <button 
+      <button
         onClick={() => setIsPaused(!isPaused)}
-        style={{
-          position: 'absolute',
-          bottom: '40px',
-          right: '40px',
-          zIndex: 10,
-          background: 'rgba(255,255,255,0.1)',
-          border: 'none',
-          color: 'white',
-          padding: '15px',
-          borderRadius: '50%',
-          cursor: 'pointer',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          backdropFilter: 'blur(10px)',
-          transition: 'background 0.3s'
-        }}
+        className="hero-pause-btn"
+        aria-label={isPaused ? 'Play hero video' : 'Pause hero video'}
         onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
-        onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
+        onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.12)'}
       >
-        {isPaused ? <Play size={24} /> : <Pause size={24} />}
+        {isPaused ? <Play size={22} /> : <Pause size={22} />}
       </button>
     </section>
   );

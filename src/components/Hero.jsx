@@ -1,96 +1,48 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
-import { Pause, Play } from 'lucide-react';
-import '../index.css';
+import React from 'react';
+import { ArrowRight } from 'lucide-react';
 
 const Hero = () => {
-  const [isPaused, setIsPaused] = useState(false);
+  const scrollTo = (id) => {
+    const el = document.querySelector(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
-    <section className="hero hero-section" id="home">
-      
-      {/* Brand Name Text (Revealed when video fades) */}
-      <motion.div 
-        style={{ position: 'absolute', zIndex: 1, textAlign: 'center' }}
-      >
-        <motion.h1 
-          className="display-text" 
-          style={{ 
-            fontSize: 'clamp(4rem, 12vw, 10rem)', 
-            color: 'white', 
-            margin: 0,
-            textTransform: 'uppercase',
-            letterSpacing: '8px',
-            lineHeight: '1'
-          }}
-          animate={isPaused ? { scale: 1 } : { scale: [0.98, 1.05] }}
-          transition={{ duration: 16, repeat: Infinity, repeatType: 'reverse', ease: "linear" }}
-        >
-          KARNA
-        </motion.h1>
-      </motion.div>
-
-      {/* Looping Hero Video (auto-optimized via Cloudinary for mobile vs desktop) */}
-      <motion.video 
-        autoPlay 
-        loop 
-        muted 
+    <section id="home" className="v2-hero">
+      <video
+        className="v2-hero-video"
+        autoPlay
+        loop
+        muted
         playsInline
         preload="metadata"
+        poster="/Cover/architecture.webp"
         src="https://res.cloudinary.com/ngnxyvnm/video/upload/f_auto,q_auto,w_1280/v1790794686/hero-video.mp4"
-        style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          zIndex: 2
-        }}
-        // 16-second animation cycle starting with text
-        animate={isPaused ? { opacity: 0 } : { opacity: [0, 0, 1, 1, 0] }}
-        transition={isPaused ? { duration: 0.5 } : { 
-          duration: 16, 
-          times: [0, 0.0625, 0.15625, 0.90625, 1], 
-          repeat: Infinity,
-          ease: "easeInOut"
-        }}
       />
-      
-      {/* Top Gradient Overlay to ensure Navbar is visible */}
-      <div style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width: '100%',
-        height: '25%',
-        background: 'linear-gradient(to bottom, rgba(0,0,0,0.8), transparent)',
-        zIndex: 3,
-        pointerEvents: 'none'
-      }} />
+      <div className="v2-hero-scrim" />
 
-      {/* Bottom Gradient Overlay for smooth transition to gallery section */}
-      <div style={{
-        position: 'absolute',
-        bottom: 0,
-        left: 0,
-        width: '100%',
-        height: '20%',
-        background: 'linear-gradient(to top, rgba(0,0,0,1), transparent)',
-        zIndex: 3,
-        pointerEvents: 'none'
-      }} />
-
-      {/* Pause Button */}
-      <button
-        onClick={() => setIsPaused(!isPaused)}
-        className="hero-pause-btn"
-        aria-label={isPaused ? 'Play hero video' : 'Pause hero video'}
-        onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
-        onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.12)'}
-      >
-        {isPaused ? <Play size={22} /> : <Pause size={22} />}
-      </button>
+      <div className="container">
+        <div className="v2-hero-content">
+          <span className="eyebrow" style={{ color: '#E6CCB2' }}>
+            Karna Studio &mdash; Photography &amp; Film
+          </span>
+          <h1 className="heading-xl">
+            Visual stories crafted with quiet precision.
+          </h1>
+          <p className="body-lead" style={{ color: 'rgba(255,255,255,0.82)', marginTop: 20 }}>
+            Editorial photography, commercial campaigns, documentaries, and short films
+            produced for brands and storytellers who value restraint and craft.
+          </p>
+          <div className="v2-hero-actions">
+            <button type="button" className="btn-primary" onClick={() => scrollTo('#work')}>
+              Explore Portfolio <ArrowRight size={15} />
+            </button>
+            <button type="button" className="btn-ghost" onClick={() => scrollTo('#contact')}>
+              Inquire Now
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
   );
 };

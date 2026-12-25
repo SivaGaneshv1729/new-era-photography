@@ -18,7 +18,7 @@ export function HaloReel({
   pauseOnHover = true,
   draggable = true,
   spread = 1.2,
-  maxCards = 64,
+  maxCards = 12,
   dragSensitivity = 1,
   centerLabel,
   showCenterLabel = true,
@@ -58,7 +58,7 @@ export function HaloReel({
         ),
     ),
     count,
-    Math.max(count, maxCards),
+    maxCards,
   );
   const step = slots ? TAU / slots : 0;
 
@@ -278,7 +278,9 @@ function WheelCard({
         position: 'absolute',
         overflow: 'hidden',
         boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3)',
-        borderRadius: '16px'
+        borderRadius: '16px',
+        willChange: 'transform',
+        backfaceVisibility: 'hidden',
       }}
     >
       {item.src ? (
@@ -286,6 +288,8 @@ function WheelCard({
           src={item.src}
           alt={decorative ? "" : (item.alt ?? "")}
           draggable={false}
+          loading="lazy"
+          decoding="async"
           style={{ pointerEvents: 'none', position: 'absolute', inset: 0, height: '100%', width: '100%', userSelect: 'none', objectFit: 'cover' }}
         />
       ) : (

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap');
+/* Fonts loaded via <link> in index.html for faster first paint */
 
 :root {
   --bg-black: #050505;
@@ -23,7 +23,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -1034,9 +1034,58 @@ ul {
   border-color: var(--primary-red);
 }
 
-/* Custom Native-Style Bold Cursor */
-* {
-  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="%23cc0000" stroke="white" stroke-width="1.5"><path d="M4 2 L16 14 L10 14 L7 20 Z"/></svg>'), auto !important;
+/* Custom Native-Style Bold Cursor (desktop pointer devices only) */
+@media (hover: hover) and (pointer: fine) {
+  * {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="%23cc0000" stroke="white" stroke-width="1.5"><path d="M4 2 L16 14 L10 14 L7 20 Z"/></svg>'), auto !important;
+  }
+}
+
+/* Pure CSS GPU-accelerated Infinite Slider */
+@keyframes infinite-scroll-x {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes infinite-scroll-x-reverse {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.infinite-slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.infinite-slider-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: infinite-scroll-x var(--slider-duration, 40s) linear infinite;
+}
+
+.infinite-slider-track.reverse {
+  animation-name: infinite-scroll-x-reverse;
+}
+
+@media (hover: hover) {
+  .infinite-slider-wrapper:hover .infinite-slider-track.pause-on-hover {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infinite-slider-track {
+    animation: none;
+  }
 }
 
 /* Infinite Slider Responsiveness */
@@ -1049,5 +1098,293 @@ ul {
   .infinite-slider-card {
     width: 240px;
     height: 160px;
+  }
+}
+
+/* =========================================================
+   MOBILE-FIRST & APP-STYLE RESPONSIVE OPTIMIZATIONS
+   ========================================================= */
+
+/* Use 100svh so mobile browser address bars never cause layout jumps */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-black);
+}
+
+.hero-pause-btn {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.hero-pause-btn:active {
+  transform: scale(0.92);
+}
+
+/* Minimal 3-photo editorial collage for mobile About section */
+.about-mobile-collage {
+  position: relative;
+  height: 220px;
+  max-width: 340px;
+  width: 100%;
+  margin: 8px auto 0;
+  padding: 0 20px;
+}
+
+.about-collage-item {
+  position: absolute;
+  width: 44%;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55);
+  background: var(--bg-dark);
+}
+
+.about-collage-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-collage-1 {
+  left: 4%;
+  top: 22px;
+  z-index: 1;
+}
+
+.about-collage-2 {
+  left: 28%;
+  top: 0;
+  z-index: 3;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.about-collage-3 {
+  right: 4%;
+  top: 26px;
+  z-index: 2;
+}
+
+/* Native 2-column category grid for mobile Our Works (replaces squeezed vertical accordion) */
+.mobile-works-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 0 16px;
+}
+
+.mobile-work-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--bg-dark);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-work-card:active {
+  transform: scale(0.96);
+}
+
+.mobile-work-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mobile-work-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.25) 45%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 14px;
+  gap: 6px;
+}
+
+.mobile-work-icon {
+  color: var(--primary-red);
+  display: flex;
+  align-items: center;
+}
+
+.mobile-work-title {
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+  color: #fff;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.mobile-work-cta {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+}
+
+/* Team cards: grayscale->color on desktop hover, full color on touch devices */
+.team-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.team-card-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+  filter: grayscale(100%);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .team-card:hover .team-card-img {
+    filter: grayscale(0%);
+    transform: scale(1.03);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .team-card-img {
+    filter: grayscale(0%);
+  }
+}
+
+/* Testimonials fade masks & card sizes */
+.testimonial-fade-left,
+.testimonial-fade-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 140px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.testimonial-fade-left {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-black), transparent);
+}
+
+.testimonial-fade-right {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-black), transparent);
+}
+
+.testimonial-card {
+  width: 320px;
+  padding: 24px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 20px !important;
+  }
+
+  .hero-pause-btn {
+    bottom: 24px;
+    right: 20px;
+    padding: 12px;
+  }
+
+  .section-about {
+    padding-top: 80px !important;
+  }
+
+  .section-works {
+    padding-top: 72px !important;
+    padding-bottom: 72px !important;
+  }
+
+  .section-infinite-gallery {
+    padding-top: 72px !important;
+    padding-bottom: 48px !important;
+  }
+
+  .section-team {
+    padding: 72px 16px !important;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 14px;
+  }
+
+  .team-card-name {
+    font-size: 1.25rem !important;
+  }
+
+  .section-testimonials {
+    padding: 72px 0 !important;
+  }
+
+  .testimonial-fade-left,
+  .testimonial-fade-right {
+    width: 36px;
+  }
+
+  .testimonial-card {
+    width: 265px;
+    padding: 20px;
+  }
+
+  .masonry-modal-overlay {
+    padding: 20px 16px;
+  }
+
+  .masonry-modal-header {
+    margin-bottom: 24px;
+  }
+
+  .footer-connect {
+    padding: 72px 16px 56px !important;
+    gap: 36px !important;
+  }
+
+  .footer-qr-grid {
+    gap: 16px !important;
+  }
+
+  .footer-qr-card {
+    padding: 20px !important;
+    gap: 14px !important;
+  }
+
+  .footer-links-grid {
+    padding: 0 24px !important;
+    gap: 36px !important;
   }
 }

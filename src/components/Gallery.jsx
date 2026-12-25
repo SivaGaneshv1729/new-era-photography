@@ -138,8 +138,8 @@ const ExpandingCards = () => {
 
   return (
     <>
-      <section id="gallery" style={{ paddingBottom: '120px', paddingTop: '120px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '60px' }}>
+      <section id="gallery" className="section-works" style={{ paddingBottom: '120px', paddingTop: '120px' }}>
+        <div style={{ textAlign: 'center', marginBottom: isDesktop ? '60px' : '36px', padding: '0 20px' }}>
           <motion.h2
             className="display-text"
             style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', margin: '0 0 10px 0' }}
@@ -160,65 +160,90 @@ const ExpandingCards = () => {
             Explore our visual journeys
           </motion.p>
         </div>
-        <ul
-          className="expanding-cards-container"
-          style={{
-            ...gridStyle,
-            ...(isDesktop
-              ? { gridTemplateRows: '1fr' }
-              : { gridTemplateColumns: '1fr' }
-            )
-          }}
-        >
-          {items.map((item, index) => (
-            <li
-              key={item.id}
-              className="expanding-card"
-              onMouseEnter={() => setActiveIndex(index)}
-              onFocus={() => setActiveIndex(index)}
-              onClick={() => openGallery(index)}
-              tabIndex={0}
-              data-active={activeIndex === index}
-            >
-              <img
-                src={item.imgSrc}
-                alt={item.title}
-                className="expanding-card-img"
-              />
-              <div className="expanding-card-gradient" />
+        {isDesktop ? (
+          <ul
+            className="expanding-cards-container"
+            style={{
+              ...gridStyle,
+              gridTemplateRows: '1fr'
+            }}
+          >
+            {items.map((item, index) => (
+              <li
+                key={item.id}
+                className="expanding-card"
+                onMouseEnter={() => setActiveIndex(index)}
+                onFocus={() => setActiveIndex(index)}
+                onClick={() => openGallery(index)}
+                tabIndex={0}
+                data-active={activeIndex === index}
+              >
+                <img
+                  src={item.imgSrc}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                  className="expanding-card-img"
+                />
+                <div className="expanding-card-gradient" />
 
-              <article className="expanding-card-content">
-                <h3 className="expanding-card-title-vertical display-text">
-                  {item.title}
-                </h3>
+                <article className="expanding-card-content">
+                  <h3 className="expanding-card-title-vertical display-text">
+                    {item.title}
+                  </h3>
 
-                <div className="expanding-card-icon">
-                  {item.icon}
+                  <div className="expanding-card-icon">
+                    {item.icon}
+                  </div>
+
+                  <h3 className="expanding-card-title display-text">
+                    {item.title}
+                  </h3>
+
+                  <p className="expanding-card-desc">
+                    {item.description}
+                  </p>
+
+                  {/* Visual hint to click to open gallery */}
+                  {activeIndex === index && (
+                    <motion.div
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
+                      transition={{ delay: 0.5 }}
+                      style={{ marginTop: '10px', fontSize: '12px', color: 'var(--primary-red)', textTransform: 'uppercase', letterSpacing: '2px', fontWeight: 'bold' }}
+                    >
+                      Click to open gallery →
+                    </motion.div>
+                  )}
+                </article>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <div className="mobile-works-grid">
+            {items.map((item, index) => (
+              <button
+                key={item.id}
+                type="button"
+                className="mobile-work-card"
+                onClick={() => openGallery(index)}
+                aria-label={`Open ${item.title} gallery`}
+              >
+                <img
+                  src={item.imgSrc}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="mobile-work-overlay">
+                  <div className="mobile-work-icon">{item.icon}</div>
+                  <h3 className="mobile-work-title display-text">{item.title}</h3>
+                  <span className="mobile-work-cta">Explore →</span>
                 </div>
-
-                <h3 className="expanding-card-title display-text">
-                  {item.title}
-                </h3>
-
-                <p className="expanding-card-desc">
-                  {item.description}
-                </p>
-
-                {/* Visual hint to click to open gallery */}
-                {activeIndex === index && (
-                  <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ delay: 0.5 }}
-                    style={{ marginTop: '10px', fontSize: '12px', color: 'var(--primary-red)', textTransform: 'uppercase', letterSpacing: '2px', fontWeight: 'bold' }}
-                  >
-                    Click to open gallery →
-                  </motion.div>
-                )}
-              </article>
-            </li>
-          ))}
-        </ul>
+              </button>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* Fullscreen Masonry Modal */}
@@ -236,7 +261,7 @@ const ExpandingCards = () => {
               <div style={{ display: 'flex', flexDirection: 'column' }}>
                 <motion.h2
                   className="display-text"
-                  style={{ fontSize: '4rem', margin: 0, lineHeight: 1 }}
+                  style={{ fontSize: 'clamp(2rem, 8vw, 4rem)', margin: 0, lineHeight: 1 }}
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.2 }}
@@ -282,6 +307,8 @@ const ExpandingCards = () => {
                   <img
                     src={img}
                     alt={`Gallery image ${i}`}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: '100%', display: 'block', borderRadius: '8px', cursor: 'pointer' }}
                     onClick={() => setEnlargedImage(img)}
                   />

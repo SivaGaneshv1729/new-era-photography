@@ -223,10 +223,10 @@ const Navbar = () => {
                 justifyContent: 'center',
                 transition: 'background 0.3s'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.background = 'white'}
+              onMouseEnter={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.25)'}
               onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
             >
-              <X size={28} color="black" style={{ transition: 'color 0.3s' }} className="mobile-close-icon" />
+              <X size={28} color="white" style={{ transition: 'color 0.3s' }} className="mobile-close-icon" />
             </button>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', alignItems: 'center', fontSize: '28px', textTransform: 'uppercase', letterSpacing: '4px' }} className="display-text">

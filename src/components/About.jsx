@@ -26,21 +26,21 @@ const About = () => {
   const AboutText = (
     <div style={{ maxWidth: isMobile ? '100%' : '650px', textAlign: isMobile ? 'center' : 'left' }}>
       <motion.p
-        style={{ fontSize: '18px', lineHeight: 1.8, color: '#ccc', marginBottom: '20px' }}
-        initial={{ opacity: 0, y: 20 }}
+        style={{ fontSize: isMobile ? '15px' : '18px', lineHeight: 1.75, color: '#ccc', marginBottom: '16px' }}
+        initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.6, delay: 0.2 }}
+        viewport={{ once: true, margin: "-60px" }}
+        transition={{ duration: 0.5, delay: 0.1 }}
       >
         Karna was born from a simple belief: every fleeting moment holds a story worth preserving. Founded as a bold creative startup by BFA (Bachelor of Fine Arts) students, we have evolved into an experienced team backed by a rich portfolio of work.
       </motion.p>
 
       <motion.p
-        style={{ fontSize: '18px', lineHeight: 1.8, color: '#ccc' }}
-        initial={{ opacity: 0, y: 20 }}
+        style={{ fontSize: isMobile ? '15px' : '18px', lineHeight: 1.75, color: '#ccc' }}
+        initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.6, delay: 0.3 }}
+        viewport={{ once: true, margin: "-60px" }}
+        transition={{ duration: 0.5, delay: 0.2 }}
       >
         To us, visual storytelling is far more than just pressing a shutter. Driven by ultimate creativity, we craft high-impact commercials, narrative short films, sleek product showcases, high-energy fashion shoots, and compelling documentaries—delivering whatever our clients need with unwavering dedication, true to our name, Karna. We’d rather let our craft speak for itself—scroll down to experience our work.
       </motion.p>
@@ -48,7 +48,7 @@ const About = () => {
   );
 
   return (
-    <section id="about" style={{ position: 'relative', overflow: 'hidden', backgroundColor: 'var(--bg-black)', paddingTop: '150px' }}>
+    <section id="about" className="section-about" style={{ position: 'relative', overflow: 'hidden', backgroundColor: 'var(--bg-black)', paddingTop: '150px' }}>
       
       {/* Massive Background Text */}
       <div style={{
@@ -93,24 +93,42 @@ const About = () => {
         </motion.h2>
       </div>
 
-      <div style={{ position: 'relative', display: 'flex', flexDirection: 'column' }}>
-        <HaloReel 
-          items={galleryImages}
-          centerLabel={isMobile ? null : AboutText}
-          centerXRatio={isMobile ? 0.5 : 0}
-          cardWidth={isMobile ? 120 : 160}
-          cardHeight={isMobile ? 170 : 230}
-          holdDuration={0}
-          stepDuration={3000}
-          style={{ height: isMobile ? '400px' : '100dvh' }}
-        />
-        
-        {isMobile && (
-          <div style={{ padding: '0 30px', paddingBottom: '80px', marginTop: '20px' }}>
+      {isMobile ? (
+        <div style={{ position: 'relative', zIndex: 10, display: 'flex', flexDirection: 'column', gap: '32px', paddingBottom: '24px' }}>
+          <div style={{ padding: '0 24px' }}>
             {AboutText}
           </div>
-        )}
-      </div>
+
+          {/* Minimal 3-photo editorial collage (distinct from Our Works grid) */}
+          <div className="about-mobile-collage" aria-hidden="true">
+            {galleryImages.slice(0, 3).map((img, i) => (
+              <motion.div
+                key={i}
+                className={`about-collage-item about-collage-${i + 1}`}
+                initial={{ opacity: 0, y: 24, rotate: i === 0 ? -4 : i === 2 ? 4 : 0 }}
+                whileInView={{ opacity: 1, y: 0, rotate: i === 0 ? -5 : i === 2 ? 5 : 0 }}
+                viewport={{ once: true, margin: "-40px" }}
+                transition={{ duration: 0.6, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
+              >
+                <img src={img.src} alt="" loading="lazy" decoding="async" />
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div style={{ position: 'relative', display: 'flex', flexDirection: 'column' }}>
+          <HaloReel
+            items={galleryImages}
+            centerLabel={AboutText}
+            centerXRatio={0}
+            cardWidth={160}
+            cardHeight={230}
+            holdDuration={0}
+            stepDuration={3000}
+            style={{ height: '100dvh' }}
+          />
+        </div>
+      )}
 
     </section>
   );

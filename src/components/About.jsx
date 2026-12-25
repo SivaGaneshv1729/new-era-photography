@@ -3,14 +3,14 @@ import { motion } from 'framer-motion';
 import HaloReel from './HaloReel';
 
 const galleryImages = [
-  { src: "/Cover/Short films.png", alt: "Short films" },
-  { src: "/Cover/product.jpg.jpeg", alt: "Product" },
-  { src: "/Cover/fashion.jpg.jpeg", alt: "Fashion" },
-  { src: "/Cover/food.jpg.jpeg", alt: "Food" },
-  { src: "/Cover/Documentary.jpg.jpeg", alt: "Documentaries" },
-  { src: "/Cover/interior architecture.jpg.jpeg", alt: "Architecture" },
-  { src: "/Cover/sports.WEBP", alt: "Sports" },
-  { src: "/Cover/wildlife.jpg.jpeg", alt: "Wildlife" },
+  { src: "/Cover/short-films.webp", alt: "Short films" },
+  { src: "/Cover/product.webp", alt: "Product" },
+  { src: "/Cover/fashion.webp", alt: "Fashion" },
+  { src: "/Cover/food.webp", alt: "Food" },
+  { src: "/Cover/documentary.webp", alt: "Documentaries" },
+  { src: "/Cover/architecture.webp", alt: "Architecture" },
+  { src: "/Cover/sports.webp", alt: "Sports" },
+  { src: "/Cover/wildlife.webp", alt: "Wildlife" },
 ];
 
 const About = () => {

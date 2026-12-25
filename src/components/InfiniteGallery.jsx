@@ -5,14 +5,14 @@ import { X, ChevronDown } from 'lucide-react';
 import FullGallery from './FullGallery';
 
 const images = [
-  "/Cover/Short films.png",
-  "/Cover/product.jpg.jpeg",
-  "/Cover/fashion.jpg.jpeg",
-  "/Cover/food.jpg.jpeg",
-  "/Cover/Documentary.jpg.jpeg",
-  "/Cover/interior architecture.jpg.jpeg",
-  "/Cover/sports.WEBP",
-  "/Cover/wildlife.jpg.jpeg",
+  "/Cover/short-films.webp",
+  "/Cover/product.webp",
+  "/Cover/fashion.webp",
+  "/Cover/food.webp",
+  "/Cover/documentary.webp",
+  "/Cover/architecture.webp",
+  "/Cover/sports.webp",
+  "/Cover/wildlife.webp",
 ];
 
 const InfiniteGallery = () => {

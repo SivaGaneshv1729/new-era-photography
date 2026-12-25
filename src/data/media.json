@@ -1,0 +1,1567 @@
+{
+  "architecture": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/01-full.webp",
+      "alt": "Architecture & Interior 01",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/02-full.webp",
+      "alt": "Architecture & Interior 02",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/03-full.webp",
+      "alt": "Architecture & Interior 03",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/04-full.webp",
+      "alt": "Architecture & Interior 04",
+      "w": 399,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/05-full.webp",
+      "alt": "Architecture & Interior 05",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/06-full.webp",
+      "alt": "Architecture & Interior 06",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/07-full.webp",
+      "alt": "Architecture & Interior 07",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/08-full.webp",
+      "alt": "Architecture & Interior 08",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/09-full.webp",
+      "alt": "Architecture & Interior 09",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/10-full.webp",
+      "alt": "Architecture & Interior 10",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/11-full.webp",
+      "alt": "Architecture & Interior 11",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/12-full.webp",
+      "alt": "Architecture & Interior 12",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/13-full.webp",
+      "alt": "Architecture & Interior 13",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/14-full.webp",
+      "alt": "Architecture & Interior 14",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/architecture/15-full.webp",
+      "alt": "Architecture & Interior 15",
+      "w": 400,
+      "h": 600
+    }
+  ],
+  "north": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/01-full.webp",
+      "alt": "North 01",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/02-full.webp",
+      "alt": "North 02",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/03-full.webp",
+      "alt": "North 03",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/north/04-full.webp",
+      "alt": "North 04",
+      "w": 450,
+      "h": 600
+    }
+  ],
+  "street-photography": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/01-full.webp",
+      "alt": "Street Photography 01",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/02-full.webp",
+      "alt": "Street Photography 02",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/03-full.webp",
+      "alt": "Street Photography 03",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/04-full.webp",
+      "alt": "Street Photography 04",
+      "w": 300,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/05-full.webp",
+      "alt": "Street Photography 05",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/06-full.webp",
+      "alt": "Street Photography 06",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/street-photography/07-full.webp",
+      "alt": "Street Photography 07",
+      "w": 600,
+      "h": 400
+    }
+  ],
+  "sports": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/01-full.webp",
+      "alt": "Sports 01",
+      "w": 428,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/02-full.webp",
+      "alt": "Sports 02",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/03-full.webp",
+      "alt": "Sports 03",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/04-full.webp",
+      "alt": "Sports 04",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/05-full.webp",
+      "alt": "Sports 05",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/06-full.webp",
+      "alt": "Sports 06",
+      "w": 600,
+      "h": 364
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/07-full.webp",
+      "alt": "Sports 07",
+      "w": 600,
+      "h": 383
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/08-full.webp",
+      "alt": "Sports 08",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/09-full.webp",
+      "alt": "Sports 09",
+      "w": 428,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/10-full.webp",
+      "alt": "Sports 10",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/11-full.webp",
+      "alt": "Sports 11",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/12-full.webp",
+      "alt": "Sports 12",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/13-full.webp",
+      "alt": "Sports 13",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/14-full.webp",
+      "alt": "Sports 14",
+      "w": 600,
+      "h": 402
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/15-full.webp",
+      "alt": "Sports 15",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/16-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/16-full.webp",
+      "alt": "Sports 16",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/17-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/17-full.webp",
+      "alt": "Sports 17",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/18-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/18-full.webp",
+      "alt": "Sports 18",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/19-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/19-full.webp",
+      "alt": "Sports 19",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/20-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/20-full.webp",
+      "alt": "Sports 20",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/21-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/21-full.webp",
+      "alt": "Sports 21",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/22-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/22-full.webp",
+      "alt": "Sports 22",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/23-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/23-full.webp",
+      "alt": "Sports 23",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/24-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/24-full.webp",
+      "alt": "Sports 24",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/25-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/25-full.webp",
+      "alt": "Sports 25",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/26-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/26-full.webp",
+      "alt": "Sports 26",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/27-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/27-full.webp",
+      "alt": "Sports 27",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/28-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/28-full.webp",
+      "alt": "Sports 28",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/29-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/29-full.webp",
+      "alt": "Sports 29",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/30-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/30-full.webp",
+      "alt": "Sports 30",
+      "w": 428,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/31-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/31-full.webp",
+      "alt": "Sports 31",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/32-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/32-full.webp",
+      "alt": "Sports 32",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/33-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/33-full.webp",
+      "alt": "Sports 33",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/34-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/34-full.webp",
+      "alt": "Sports 34",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/35-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/sports/35-full.webp",
+      "alt": "Sports 35",
+      "w": 600,
+      "h": 400
+    }
+  ],
+  "fashion": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/01-full.webp",
+      "alt": "Fashion 01",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/02-full.webp",
+      "alt": "Fashion 02",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/03-full.webp",
+      "alt": "Fashion 03",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/04-full.webp",
+      "alt": "Fashion 04",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/05-full.webp",
+      "alt": "Fashion 05",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/06-full.webp",
+      "alt": "Fashion 06",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/07-full.webp",
+      "alt": "Fashion 07",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/08-full.webp",
+      "alt": "Fashion 08",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/09-full.webp",
+      "alt": "Fashion 09",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/10-full.webp",
+      "alt": "Fashion 10",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/11-full.webp",
+      "alt": "Fashion 11",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/12-full.webp",
+      "alt": "Fashion 12",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/13-full.webp",
+      "alt": "Fashion 13",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/14-full.webp",
+      "alt": "Fashion 14",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/15-full.webp",
+      "alt": "Fashion 15",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/16-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/16-full.webp",
+      "alt": "Fashion 16",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/17-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/17-full.webp",
+      "alt": "Fashion 17",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/18-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/18-full.webp",
+      "alt": "Fashion 18",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/19-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/19-full.webp",
+      "alt": "Fashion 19",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/20-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/20-full.webp",
+      "alt": "Fashion 20",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/21-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/21-full.webp",
+      "alt": "Fashion 21",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/22-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/22-full.webp",
+      "alt": "Fashion 22",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/23-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/23-full.webp",
+      "alt": "Fashion 23",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/24-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/24-full.webp",
+      "alt": "Fashion 24",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/25-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/25-full.webp",
+      "alt": "Fashion 25",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/26-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/26-full.webp",
+      "alt": "Fashion 26",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/27-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/27-full.webp",
+      "alt": "Fashion 27",
+      "w": 418,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/28-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/28-full.webp",
+      "alt": "Fashion 28",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/29-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/fashion/29-full.webp",
+      "alt": "Fashion 29",
+      "w": 400,
+      "h": 600
+    }
+  ],
+  "wildlife": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/01-full.webp",
+      "alt": "Wildlife 01",
+      "w": 491,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/02-full.webp",
+      "alt": "Wildlife 02",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/03-full.webp",
+      "alt": "Wildlife 03",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/04-full.webp",
+      "alt": "Wildlife 04",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/05-full.webp",
+      "alt": "Wildlife 05",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/06-full.webp",
+      "alt": "Wildlife 06",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/wildlife/07-full.webp",
+      "alt": "Wildlife 07",
+      "w": 600,
+      "h": 400
+    }
+  ],
+  "documentaries": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/01-full.webp",
+      "alt": "Documentaries 01",
+      "w": 600,
+      "h": 484
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/02-full.webp",
+      "alt": "Documentaries 02",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/03-full.webp",
+      "alt": "Documentaries 03",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/04-full.webp",
+      "alt": "Documentaries 04",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/05-full.webp",
+      "alt": "Documentaries 05",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/06-full.webp",
+      "alt": "Documentaries 06",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/07-full.webp",
+      "alt": "Documentaries 07",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/08-full.webp",
+      "alt": "Documentaries 08",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/09-full.webp",
+      "alt": "Documentaries 09",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/10-full.webp",
+      "alt": "Documentaries 10",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/11-full.webp",
+      "alt": "Documentaries 11",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/12-full.webp",
+      "alt": "Documentaries 12",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/13-full.webp",
+      "alt": "Documentaries 13",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/14-full.webp",
+      "alt": "Documentaries 14",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/15-full.webp",
+      "alt": "Documentaries 15",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/16-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/16-full.webp",
+      "alt": "Documentaries 16",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/17-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/17-full.webp",
+      "alt": "Documentaries 17",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/18-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/documentaries/18-full.webp",
+      "alt": "Documentaries 18",
+      "w": 600,
+      "h": 400
+    }
+  ],
+  "product": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/01-full.webp",
+      "alt": "Product 01",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/02-full.webp",
+      "alt": "Product 02",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/03-full.webp",
+      "alt": "Product 03",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/04-full.webp",
+      "alt": "Product 04",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/05-full.webp",
+      "alt": "Product 05",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/06-full.webp",
+      "alt": "Product 06",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/07-full.webp",
+      "alt": "Product 07",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/08-full.webp",
+      "alt": "Product 08",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/09-full.webp",
+      "alt": "Product 09",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/10-full.webp",
+      "alt": "Product 10",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/11-full.webp",
+      "alt": "Product 11",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/12-full.webp",
+      "alt": "Product 12",
+      "w": 433,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/13-full.webp",
+      "alt": "Product 13",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/14-full.webp",
+      "alt": "Product 14",
+      "w": 487,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/15-full.webp",
+      "alt": "Product 15",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/16-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/16-full.webp",
+      "alt": "Product 16",
+      "w": 561,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/17-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/17-full.webp",
+      "alt": "Product 17",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/18-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/18-full.webp",
+      "alt": "Product 18",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/19-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/19-full.webp",
+      "alt": "Product 19",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/20-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/20-full.webp",
+      "alt": "Product 20",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/21-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/21-full.webp",
+      "alt": "Product 21",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/22-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/22-full.webp",
+      "alt": "Product 22",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/23-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/23-full.webp",
+      "alt": "Product 23",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/24-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/24-full.webp",
+      "alt": "Product 24",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/25-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/25-full.webp",
+      "alt": "Product 25",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/26-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/26-full.webp",
+      "alt": "Product 26",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/27-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/27-full.webp",
+      "alt": "Product 27",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/28-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/28-full.webp",
+      "alt": "Product 28",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/29-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/29-full.webp",
+      "alt": "Product 29",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/30-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/30-full.webp",
+      "alt": "Product 30",
+      "w": 407,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/31-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/31-full.webp",
+      "alt": "Product 31",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/32-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/32-full.webp",
+      "alt": "Product 32",
+      "w": 506,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/33-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/33-full.webp",
+      "alt": "Product 33",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/34-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/34-full.webp",
+      "alt": "Product 34",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/35-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/35-full.webp",
+      "alt": "Product 35",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/36-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/36-full.webp",
+      "alt": "Product 36",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/37-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/37-full.webp",
+      "alt": "Product 37",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/38-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/38-full.webp",
+      "alt": "Product 38",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/39-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/39-full.webp",
+      "alt": "Product 39",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/40-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/40-full.webp",
+      "alt": "Product 40",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/41-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/41-full.webp",
+      "alt": "Product 41",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/42-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/42-full.webp",
+      "alt": "Product 42",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/43-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/43-full.webp",
+      "alt": "Product 43",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/44-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/44-full.webp",
+      "alt": "Product 44",
+      "w": 398,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/45-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/45-full.webp",
+      "alt": "Product 45",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/46-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/46-full.webp",
+      "alt": "Product 46",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/47-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/47-full.webp",
+      "alt": "Product 47",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/48-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/48-full.webp",
+      "alt": "Product 48",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/49-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/49-full.webp",
+      "alt": "Product 49",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/50-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/50-full.webp",
+      "alt": "Product 50",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/51-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/51-full.webp",
+      "alt": "Product 51",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/52-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/52-full.webp",
+      "alt": "Product 52",
+      "w": 600,
+      "h": 450
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/53-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/53-full.webp",
+      "alt": "Product 53",
+      "w": 480,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/54-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/54-full.webp",
+      "alt": "Product 54",
+      "w": 600,
+      "h": 480
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/55-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/55-full.webp",
+      "alt": "Product 55",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/56-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/56-full.webp",
+      "alt": "Product 56",
+      "w": 403,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/57-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/product/57-full.webp",
+      "alt": "Product 57",
+      "w": 600,
+      "h": 450
+    }
+  ],
+  "food": [
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/01-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/01-full.webp",
+      "alt": "Food 01",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/02-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/02-full.webp",
+      "alt": "Food 02",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/03-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/03-full.webp",
+      "alt": "Food 03",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/04-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/04-full.webp",
+      "alt": "Food 04",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/05-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/05-full.webp",
+      "alt": "Food 05",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/06-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/06-full.webp",
+      "alt": "Food 06",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/07-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/07-full.webp",
+      "alt": "Food 07",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/08-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/08-full.webp",
+      "alt": "Food 08",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/09-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/09-full.webp",
+      "alt": "Food 09",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/10-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/10-full.webp",
+      "alt": "Food 10",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/11-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/11-full.webp",
+      "alt": "Food 11",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/12-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/12-full.webp",
+      "alt": "Food 12",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/13-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/13-full.webp",
+      "alt": "Food 13",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/14-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/14-full.webp",
+      "alt": "Food 14",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/15-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/15-full.webp",
+      "alt": "Food 15",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/16-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/16-full.webp",
+      "alt": "Food 16",
+      "w": 441,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/17-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/17-full.webp",
+      "alt": "Food 17",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/18-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/18-full.webp",
+      "alt": "Food 18",
+      "w": 600,
+      "h": 429
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/19-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/19-full.webp",
+      "alt": "Food 19",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/20-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/20-full.webp",
+      "alt": "Food 20",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/21-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/21-full.webp",
+      "alt": "Food 21",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/22-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/22-full.webp",
+      "alt": "Food 22",
+      "w": 408,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/23-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/23-full.webp",
+      "alt": "Food 23",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/24-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/24-full.webp",
+      "alt": "Food 24",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/25-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/25-full.webp",
+      "alt": "Food 25",
+      "w": 600,
+      "h": 429
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/26-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/26-full.webp",
+      "alt": "Food 26",
+      "w": 429,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/27-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/27-full.webp",
+      "alt": "Food 27",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/28-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/28-full.webp",
+      "alt": "Food 28",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/29-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/29-full.webp",
+      "alt": "Food 29",
+      "w": 600,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/30-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/30-full.webp",
+      "alt": "Food 30",
+      "w": 600,
+      "h": 400
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/31-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/31-full.webp",
+      "alt": "Food 31",
+      "w": 600,
+      "h": 450
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/32-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/32-full.webp",
+      "alt": "Food 32",
+      "w": 600,
+      "h": 450
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/33-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/33-full.webp",
+      "alt": "Food 33",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/34-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/34-full.webp",
+      "alt": "Food 34",
+      "w": 600,
+      "h": 450
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/35-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/35-full.webp",
+      "alt": "Food 35",
+      "w": 450,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/36-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/36-full.webp",
+      "alt": "Food 36",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/37-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/37-full.webp",
+      "alt": "Food 37",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/38-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/38-full.webp",
+      "alt": "Food 38",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/39-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/39-full.webp",
+      "alt": "Food 39",
+      "w": 401,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/40-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/40-full.webp",
+      "alt": "Food 40",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/41-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/41-full.webp",
+      "alt": "Food 41",
+      "w": 398,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/42-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/42-full.webp",
+      "alt": "Food 42",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/43-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/43-full.webp",
+      "alt": "Food 43",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/44-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/44-full.webp",
+      "alt": "Food 44",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/45-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/45-full.webp",
+      "alt": "Food 45",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/46-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/46-full.webp",
+      "alt": "Food 46",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/47-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/47-full.webp",
+      "alt": "Food 47",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/48-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/48-full.webp",
+      "alt": "Food 48",
+      "w": 400,
+      "h": 600
+    },
+    {
+      "thumb": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/49-thumb.webp",
+      "full": "https://cdn.jsdelivr.net/gh/SivaGaneshv1729/karna-media@main/food/49-full.webp",
+      "alt": "Food 49",
+      "w": 600,
+      "h": 400
+    }
+  ]
+}

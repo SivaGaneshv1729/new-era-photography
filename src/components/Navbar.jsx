@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Phone, Menu, X } from 'lucide-react';
+import { Phone, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence, LayoutGroup, useScroll, useMotionValueEvent } from 'framer-motion';
 
 const navItems = [
@@ -65,28 +65,35 @@ const Navbar = () => {
         }}
       >
         {/* Left: Logo */}
-        <div className="nav-logo display-text" style={{ fontSize: '24px', letterSpacing: '2px', cursor: 'pointer', zIndex: 100, flex: 1 }}>
+        <div
+          className="nav-logo display-text"
+          onClick={() => handleSelect('home', '#home')}
+          role="button"
+          tabIndex={0}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') handleSelect('home', '#home'); }}
+          style={{ fontSize: '24px', letterSpacing: '2px', cursor: 'pointer', zIndex: 100 }}
+        >
           KARNA
         </div>
 
         {/* Center: Exactly middle, Black Pill Background with White Active States (Hidden on Mobile) */}
         {!isMobile && (
-          <div 
+          <div
             className="nav-links-container"
-          style={{ 
-            position: 'absolute',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            display: 'flex', 
-            alignItems: 'center', 
-            backgroundColor: 'black', 
-            padding: '6px', 
-            borderRadius: '40px',
-            gap: '4px',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.5)',
-            zIndex: 100
-          }}
-        >
+            style={{
+              position: 'absolute',
+              left: '50%',
+              transform: 'translateX(-50%)',
+              display: 'flex',
+              alignItems: 'center',
+              backgroundColor: 'black',
+              padding: '6px',
+              borderRadius: '40px',
+              gap: '4px',
+              boxShadow: '0 4px 20px rgba(0,0,0,0.5)',
+              zIndex: 120
+            }}
+          >
           <LayoutGroup>
             {navItems.map((item) => (
               <button
@@ -134,48 +141,51 @@ const Navbar = () => {
         )}
         
         {/* Right: Icons & Expandable White Book Button */}
-        <div className="nav-icons" style={{ display: 'flex', alignItems: 'center', gap: '20px', zIndex: 100, flex: 1, justifyContent: 'flex-end' }}>
+        <div className="nav-icons" style={{ display: 'flex', alignItems: 'center', gap: '20px', zIndex: 100 }}>
           
           {!isMobile && (
-            <motion.div 
-              className="nav-book-btn" 
+            <motion.button
+              type="button"
+              className="nav-book-btn"
+              onClick={() => handleSelect('contact', '#contact')}
               onMouseEnter={() => setIsBookHovered(true)}
-            onMouseLeave={() => setIsBookHovered(false)}
-            animate={{
-              padding: isBookHovered ? "10px 24px" : "12px",
-              borderRadius: isBookHovered ? "30px" : "50%",
-            }}
-            transition={{ type: "spring", stiffness: 400, damping: 30 }}
-            style={{ 
-              display: 'flex', 
-              alignItems: 'center', 
-              cursor: 'pointer', 
-              backgroundColor: 'white', 
-              color: 'black',
-              boxShadow: '0 4px 15px rgba(0,0,0,0.1)',
-              overflow: 'hidden'
-            }}
-          >
-            <Phone size={18} style={{ flexShrink: 0 }} /> 
-            <AnimatePresence>
-              {isBookHovered && (
-                <motion.span
-                  initial={{ width: 0, opacity: 0, marginLeft: 0 }}
-                  animate={{ width: "auto", opacity: 1, marginLeft: "8px" }}
-                  exit={{ width: 0, opacity: 0, marginLeft: 0 }}
-                  transition={{ duration: 0.2 }}
-                  style={{ 
-                    fontSize: '14px', 
-                    fontWeight: 'bold', 
-                    textTransform: 'uppercase',
-                    whiteSpace: 'nowrap'
-                  }}
-                >
-                  Book a Call
-                </motion.span>
-              )}
-            </AnimatePresence>
-          </motion.div>
+              onMouseLeave={() => setIsBookHovered(false)}
+              animate={{
+                padding: isBookHovered ? "10px 24px" : "12px",
+                borderRadius: isBookHovered ? "30px" : "50%",
+              }}
+              transition={{ type: "spring", stiffness: 400, damping: 30 }}
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                cursor: 'pointer',
+                backgroundColor: 'white',
+                color: 'black',
+                border: 'none',
+                boxShadow: '0 4px 15px rgba(0,0,0,0.1)',
+                overflow: 'hidden'
+              }}
+            >
+              <Phone size={18} style={{ flexShrink: 0 }} />
+              <AnimatePresence>
+                {isBookHovered && (
+                  <motion.span
+                    initial={{ width: 0, opacity: 0, marginLeft: 0 }}
+                    animate={{ width: "auto", opacity: 1, marginLeft: "8px" }}
+                    exit={{ width: 0, opacity: 0, marginLeft: 0 }}
+                    transition={{ duration: 0.2 }}
+                    style={{
+                      fontSize: '14px',
+                      fontWeight: 'bold',
+                      textTransform: 'uppercase',
+                      whiteSpace: 'nowrap'
+                    }}
+                  >
+                    Book a Call
+                  </motion.span>
+                )}
+              </AnimatePresence>
+            </motion.button>
           )}
 
           <div className="nav-hamburger" onClick={() => setIsMenuOpen(true)}>

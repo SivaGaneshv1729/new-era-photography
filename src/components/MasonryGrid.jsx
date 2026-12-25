@@ -1,78 +1,13 @@
 import * as React from 'react';
-import {
-  motion,
-  useInView,
-  useMotionValue,
-  useTransform,
-  useSpring,
-} from 'framer-motion';
-
-const GridItem = ({ children }) => {
-  const ref = React.useRef(null);
-
-  const x = useMotionValue(0);
-  const y = useMotionValue(0);
-
-  const mouseXSpring = useSpring(x, { stiffness: 300, damping: 20 });
-  const mouseYSpring = useSpring(y, { stiffness: 300, damping: 20 });
-
-  const rotateX = useTransform(mouseYSpring, [-0.5, 0.5], ['10deg', '-10deg']);
-  const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], ['-10deg', '10deg']);
-
-  const handleMouseMove = (e) => {
-    if (!ref.current) return;
-    const { left, top, width, height } = ref.current.getBoundingClientRect();
-    const mouseX = e.clientX - left;
-    const mouseY = e.clientY - top;
-    x.set(mouseX / width - 0.5);
-    y.set(mouseY / height - 0.5);
-  };
-
-  const handleMouseLeave = () => {
-    x.set(0);
-    y.set(0);
-  };
-
-  return (
-    <motion.div
-      ref={ref}
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
-      style={{
-        transformStyle: 'preserve-3d',
-        perspective: '1000px',
-        pointerEvents: 'auto', // Fix click propagation
-        position: 'relative',
-        zIndex: 1
-      }}
-      className="masonry-grid-item-wrapper"
-    >
-      <motion.div
-        style={{
-          rotateX,
-          rotateY,
-          transformStyle: 'preserve-3d',
-        }}
-        whileTap={{ scale: 0.95 }}
-        whileHover={{ zIndex: 10 }} // Ensure hovered item is clickable above others
-        className="masonry-grid-item-inner"
-      >
-        {children}
-      </motion.div>
-    </motion.div>
-  );
-};
+import { motion } from 'framer-motion';
 
 const MasonryGrid = ({
   items,
   renderItem,
   className = '',
   gap = '1rem',
-  staggerDelay = 0.05,
+  staggerDelay = 0.03,
 }) => {
-  const containerRef = React.useRef(null);
-  const isInView = useInView(containerRef, { once: true, amount: 0.2 });
-
   const containerVariants = {
     hidden: {},
     visible: {
@@ -83,13 +18,12 @@ const MasonryGrid = ({
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30, scale: 0.95 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
       y: 0,
-      scale: 1,
       transition: {
-        duration: 0.5,
+        duration: 0.28,
         ease: 'easeOut',
       },
     },
@@ -97,11 +31,10 @@ const MasonryGrid = ({
 
   return (
     <motion.div
-      ref={containerRef}
       className={`masonry-grid-container ${className}`}
       style={{ columnGap: gap }}
       initial="hidden"
-      animate={isInView ? 'visible' : 'hidden'}
+      animate="visible"
       variants={containerVariants}
       role="list"
     >
@@ -112,7 +45,11 @@ const MasonryGrid = ({
           variants={itemVariants}
           role="listitem"
         >
-          <GridItem>{renderItem(item, index)}</GridItem>
+          <div className="masonry-grid-item-wrapper">
+            <div className="masonry-grid-item-inner">
+              {renderItem(item, index)}
+            </div>
+          </div>
         </motion.div>
       ))}
     </motion.div>

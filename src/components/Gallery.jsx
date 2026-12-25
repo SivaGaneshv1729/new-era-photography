@@ -13,6 +13,8 @@ import {
   Film,
   Compass,
   Music,
+  Share2,
+  Check,
   X
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -141,7 +143,75 @@ const ExpandingCards = () => {
   const [isDesktop, setIsDesktop] = React.useState(false);
   const [selectedGallery, setSelectedGallery] = React.useState(null);
   const [enlargedImage, setEnlargedImage] = React.useState(null);
+  const [enlargedId, setEnlargedId] = React.useState(null);
+  const [copiedKey, setCopiedKey] = React.useState(null);
   const [visibleCount, setVisibleCount] = React.useState(PAGE_SIZE);
+
+  // Sync modal/lightbox state from URL query params (?category=...&photo=...)
+  React.useEffect(() => {
+    const syncFromUrl = () => {
+      const params = new URLSearchParams(window.location.search);
+      const catKey = params.get('category');
+      const photoId = params.get('photo');
+
+      if (catKey) {
+        const foundCat = items.find((i) => i.mediaKey === catKey);
+        if (foundCat) {
+          setSelectedGallery(foundCat);
+          document.body.style.overflow = 'hidden';
+          if (photoId) {
+            const list = mediaData[catKey] || [];
+            const foundPhoto = list.find((p) => p.id === photoId);
+            if (foundPhoto) {
+              setEnlargedImage(foundPhoto.full);
+              setEnlargedId(foundPhoto.id);
+              return;
+            }
+          }
+          setEnlargedImage(null);
+          setEnlargedId(null);
+          return;
+        }
+      }
+      setSelectedGallery(null);
+      setEnlargedImage(null);
+      setEnlargedId(null);
+      document.body.style.overflow = '';
+    };
+
+    syncFromUrl();
+    window.addEventListener('popstate', syncFromUrl);
+    return () => window.removeEventListener('popstate', syncFromUrl);
+  }, []);
+
+  const updateUrl = (categoryKey, photoId) => {
+    const url = new URL(window.location.href);
+    if (categoryKey) {
+      url.searchParams.set('category', categoryKey);
+    } else {
+      url.searchParams.delete('category');
+    }
+    if (photoId) {
+      url.searchParams.set('photo', photoId);
+    } else {
+      url.searchParams.delete('photo');
+    }
+    window.history.pushState({}, '', url.toString());
+  };
+
+  const copyShareUrl = async (key, categoryKey, photoId) => {
+    const url = new URL(window.location.href);
+    url.searchParams.set('category', categoryKey);
+    if (photoId) url.searchParams.set('photo', photoId);
+    else url.searchParams.delete('photo');
+    try {
+      await navigator.clipboard.writeText(url.toString());
+      setCopiedKey(key);
+      window.setTimeout(() => setCopiedKey(null), 1800);
+    } catch {
+      // Fallback: ignore if clipboard API unavailable
+    }
+  };
 
   const maxStart = Math.max(0, items.length - VISIBLE_CARDS);
   const visibleItems = React.useMemo(
@@ -184,6 +254,7 @@ const ExpandingCards = () => {
     setSelectedGallery(item);
     setVisibleCount(PAGE_SIZE);
     document.body.style.overflow = 'hidden';
+    updateUrl(item.mediaKey, null);
   };
 
   const activeMedia = React.useMemo(() => {
@@ -193,7 +264,26 @@ const ExpandingCards = () => {
 
   const closeGallery = () => {
     setSelectedGallery(null);
-    document.body.style.overflow = 'auto';
+    setEnlargedImage(null);
+    setEnlargedId(null);
+    document.body.style.overflow = '';
+    updateUrl(null, null);
+  };
+
+  const openPhoto = (media) => {
+    setEnlargedImage(media.full);
+    setEnlargedId(media.id || null);
+    if (selectedGallery) {
+      updateUrl(selectedGallery.mediaKey, media.id || null);
+    }
+  };
+
+  const closePhoto = () => {
+    setEnlargedImage(null);
+    setEnlargedId(null);
+    if (selectedGallery) {
+      updateUrl(selectedGallery.mediaKey, null);
+    }
   };
 
   return (
@@ -431,25 +521,47 @@ const ExpandingCards = () => {
                   {selectedGallery.description}
                 </motion.p>
               </div>
-              <button
-                onClick={closeGallery}
-                style={{
-                  background: 'rgba(255,255,255,0.1)',
-                  border: 'none',
-                  color: 'white',
-                  padding: '12px',
-                  borderRadius: '50%',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  transition: 'background 0.3s'
-                }}
-                onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
-                onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
-              >
-                <X size={28} />
-              </button>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <button
+                  type="button"
+                  onClick={() => copyShareUrl('cat', selectedGallery.mediaKey, null)}
+                  title="Copy shareable link"
+                  aria-label="Share category link"
+                  style={{
+                    background: 'rgba(255,255,255,0.1)',
+                    border: 'none',
+                    color: copiedKey === 'cat' ? '#4ade80' : 'white',
+                    padding: '12px',
+                    borderRadius: '50%',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    transition: 'background 0.3s'
+                  }}
+                >
+                  {copiedKey === 'cat' ? <Check size={22} /> : <Share2 size={22} />}
+                </button>
+                <button
+                  onClick={closeGallery}
+                  style={{
+                    background: 'rgba(255,255,255,0.1)',
+                    border: 'none',
+                    color: 'white',
+                    padding: '12px',
+                    borderRadius: '50%',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    transition: 'background 0.3s'
+                  }}
+                  onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
+                  onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
+                >
+                  <X size={28} />
+                </button>
+              </div>
             </div>
 
             <div style={{ maxWidth: '1400px', margin: '0 auto', width: '100%' }}>
@@ -475,7 +587,7 @@ const ExpandingCards = () => {
                           borderRadius: '8px',
                           cursor: 'pointer'
                         }}
-                        onClick={() => setEnlargedImage(media.full)}
+                        onClick={() => openPhoto(media)}
                       />
                     )}
                   />
@@ -529,31 +641,52 @@ const ExpandingCards = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            onClick={() => setEnlargedImage(null)}
+            onClick={closePhoto}
           >
-            <button
-              onClick={() => setEnlargedImage(null)}
-              style={{
-                position: 'absolute',
-                top: '40px',
-                right: '40px',
-                background: 'rgba(255,255,255,0.1)',
-                border: 'none',
-                color: 'white',
-                padding: '10px',
-                borderRadius: '50%',
-                cursor: 'pointer',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                backdropFilter: 'blur(10px)',
-                transition: 'background 0.3s'
-              }}
-              onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
-              onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
-            >
-              <X size={28} />
-            </button>
+            <div style={{ position: 'absolute', top: '24px', right: '24px', display: 'flex', gap: '10px' }} onClick={(e) => e.stopPropagation()}>
+              {selectedGallery && enlargedId && (
+                <button
+                  type="button"
+                  onClick={() => copyShareUrl('photo', selectedGallery.mediaKey, enlargedId)}
+                  title="Copy direct photo link"
+                  aria-label="Share photo link"
+                  style={{
+                    background: 'rgba(255,255,255,0.1)',
+                    border: 'none',
+                    color: copiedKey === 'photo' ? '#4ade80' : 'white',
+                    padding: '10px',
+                    borderRadius: '50%',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    backdropFilter: 'blur(10px)',
+                  }}
+                >
+                  {copiedKey === 'photo' ? <Check size={22} /> : <Share2 size={22} />}
+                </button>
+              )}
+              <button
+                onClick={closePhoto}
+                style={{
+                  background: 'rgba(255,255,255,0.1)',
+                  border: 'none',
+                  color: 'white',
+                  padding: '10px',
+                  borderRadius: '50%',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  backdropFilter: 'blur(10px)',
+                  transition: 'background 0.3s'
+                }}
+                onMouseEnter={(e) => e.currentTarget.style.background = 'var(--primary-red)'}
+                onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.1)'}
+              >
+                <X size={28} />
+              </button>
+            </div>
             <motion.img
               src={enlargedImage}
               alt="Enlarged gallery view"
